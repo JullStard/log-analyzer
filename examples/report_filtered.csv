@@ -1,0 +1,26 @@
+section,key,value
+lines,total,1209
+lines,valid,1200
+lines,malformed,9
+events,matched,31
+filter,from,2026-09-03T00:00:00Z
+filter,to,2026-09-06T00:00:00Z
+filter,level,"WARN,ERROR"
+filter,source,payment-worker
+level,TRACE,0
+level,DEBUG,0
+level,INFO,0
+level,WARN,1
+level,ERROR,30
+source,payment-worker,31
+top_error_code,PAYMENT_DECLINED,15
+top_error_code,PAYMENT_TIMEOUT,15
+malformed_line,36,неверный формат даты: 'not-a-timestamp'
+malformed_line,161,неверный уровень: 'NOTICE'
+malformed_line,281,пустое поле: eventCode
+malformed_line,411,неверный формат даты: '2026-09-04 09:00:00'
+malformed_line,551,"ожидалось 5 полей, получено 4"
+malformed_line,691,"ожидалось 5 полей, получено 6"
+malformed_line,831,пустое поле: level
+malformed_line,971,пустое поле: message
+malformed_line,1111,пустая строка

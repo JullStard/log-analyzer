@@ -1,0 +1,118 @@
+{
+  "filters": {
+    "from": null,
+    "to": null,
+    "level": null,
+    "source": null
+  },
+  "lines": {
+    "total": 1209,
+    "valid": 1200,
+    "malformed": 9
+  },
+  "matched_events": 1200,
+  "by_level": [
+    {
+      "level": "TRACE",
+      "count": 0
+    },
+    {
+      "level": "DEBUG",
+      "count": 139
+    },
+    {
+      "level": "INFO",
+      "count": 437
+    },
+    {
+      "level": "WARN",
+      "count": 149
+    },
+    {
+      "level": "ERROR",
+      "count": 475
+    }
+  ],
+  "by_source": [
+    {
+      "source": "inventory-api",
+      "count": 317
+    },
+    {
+      "source": "orders-api",
+      "count": 286
+    },
+    {
+      "source": "auth-api",
+      "count": 251
+    },
+    {
+      "source": "payment-worker",
+      "count": 234
+    },
+    {
+      "source": "gateway",
+      "count": 112
+    }
+  ],
+  "top_error_codes": [
+    {
+      "code": "PAYMENT_TIMEOUT",
+      "count": 97
+    },
+    {
+      "code": "ORDER_REJECTED",
+      "count": 88
+    },
+    {
+      "code": "HTTP_502",
+      "count": 86
+    },
+    {
+      "code": "PAYMENT_DECLINED",
+      "count": 83
+    },
+    {
+      "code": "STOCK_LOW",
+      "count": 24
+    }
+  ],
+  "malformed_lines": [
+    {
+      "line": 36,
+      "reason": "неверный формат даты: 'not-a-timestamp'"
+    },
+    {
+      "line": 161,
+      "reason": "неверный уровень: 'NOTICE'"
+    },
+    {
+      "line": 281,
+      "reason": "пустое поле: eventCode"
+    },
+    {
+      "line": 411,
+      "reason": "неверный формат даты: '2026-09-04 09:00:00'"
+    },
+    {
+      "line": 551,
+      "reason": "ожидалось 5 полей, получено 4"
+    },
+    {
+      "line": 691,
+      "reason": "ожидалось 5 полей, получено 6"
+    },
+    {
+      "line": 831,
+      "reason": "пустое поле: level"
+    },
+    {
+      "line": 971,
+      "reason": "пустое поле: message"
+    },
+    {
+      "line": 1111,
+      "reason": "пустая строка"
+    }
+  ]
+}
